@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+auto_reports/
+auto_reports_extended/
+*.xlsx
+*.csv
+*.json
+.DS_Store
+.vscode/
+.idea/
